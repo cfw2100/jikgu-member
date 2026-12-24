@@ -1,2 +1,2 @@
 /*! © 2026 직구하라 (jikguhara). All rights reserved. 무단 복제·배포·수정·재판매 금지. */
-window.APP_API="https://efuaaprzqsbxgphiblex.supabase.co/functions/v1/memberapp",window.LIVE="wss://efuaaprzqsbxgphiblex.supabase.co/realtime/v1/websocket?vsn=1.0.0&apikey=sb_publishable_UdX7-s-JgdRD5DD2H3T9Og_2L-PQBCh";
+window.APP_API="https://efuaaprzqsbxgphiblex.supabase.co/functions/v1/memberapp",window.LIVE="wss://efuaaprzqsbxgphiblex.supabase.co/realtime/v1/websocket?vsn=1.0.0&apikey=sb_publishable_UdX7-s-JgdRD5DD2H3T9Og_2L-PQBCh",window.BELL="BAwhZsE5tIVDD_2rMCWC9FIMkhVDuzmGmE_gmFnDcBs_hleLdVIyjxD30VBDiClvVigYK7dKRSexlNuoVD6i8-8";
